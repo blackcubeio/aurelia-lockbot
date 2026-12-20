@@ -2,7 +2,7 @@ import { DI } from 'aurelia';
 import { LockbotDefault } from './enums/lockbot';
 
 export interface ILockbotConfig {
-    /** Where a challenge is asked (LockbotChallengeHandler of blackcube/lockbot); a form can name its own */
+    /** Where a challenge is asked: the challenge route of the application; a form can name its own */
     challengeUrl: string;
     /** Highest number tried to solve a challenge: the maxSecretNumber of the server */
     maxSecretNumber: number;

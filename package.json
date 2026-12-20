@@ -1,9 +1,17 @@
 {
     "name": "@blackcube/aurelia-lockbot",
     "version": "1.0.0-rc1",
-    "description": "Blackcube Aurelia 2 Lockbot: the lockbot-security attribute that protects a form with a proof of work challenge, server side in blackcube/lockbot",
+    "description": "Blackcube Lockbot for Aurelia 2: the lockbot-security attribute that protects a form with a proof of work challenge solved by @blackcube/lockbot; the routes it calls come from blackcube/lockbot (Yii3) or @blackcube/nestjs-lockbot",
     "author": "Philippe Gaultier <philippe@blackcube.io>",
     "license": "BSD-3-Clause",
+    "homepage": "https://github.com/blackcubeio/aurelia-lockbot",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/blackcubeio/aurelia-lockbot.git"
+    },
+    "bugs": {
+        "url": "https://github.com/blackcubeio/aurelia-lockbot/issues"
+    },
     "type": "module",
     "module": "./dist/index.es.js",
     "types": "./dist/types/index.d.ts",
@@ -14,10 +22,13 @@
         }
     },
     "files": [
-        "dist"
+        "dist",
+        "docs",
+        "llm-doc",
+        "CHANGELOG.md"
     ],
     "dependencies": {
-        "@blackcube/lockbot": "^1.0.0-rc1"
+        "@blackcube/lockbot": "^1.0.0"
     },
     "devDependencies": {
         "@aurelia/vite-plugin": "^2.0.0-rc.2",
@@ -34,6 +45,7 @@
         "clean": "rimraf ./dist",
         "build": "vite build && tsc --emitDeclarationOnly",
         "prebuild": "npm run clean",
-        "build:watch": "vite build --watch"
+        "build:watch": "vite build --watch",
+        "prepublishOnly": "npm run build"
     }
 }
