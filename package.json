@@ -1,6 +1,6 @@
 {
     "name": "@blackcube/aurelia-lockbot",
-    "version": "1.0.0-rc1",
+    "version": "1.0.0",
     "description": "Blackcube Lockbot for Aurelia 2: the lockbot-security attribute that protects a form with a proof of work challenge solved by @blackcube/lockbot; the routes it calls come from blackcube/lockbot (Yii3) or @blackcube/nestjs-lockbot",
     "author": "Philippe Gaultier <philippe@blackcube.io>",
     "license": "BSD-3-Clause",
