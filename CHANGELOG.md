@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [2.0.0] - 2026-12-22
+
+- The major version follows the Blackcube 2.0.0 packages. The API does not change.
+
 ## [1.0.0] - 2026-12-20
 
 Initial release.
