@@ -28,7 +28,7 @@
         "CHANGELOG.md"
     ],
     "dependencies": {
-        "@blackcube/lockbot": "^1.0.0"
+        "@blackcube/lockbot": "^1.0"
     },
     "devDependencies": {
         "@aurelia/vite-plugin": "^2.0.0-rc.2",
