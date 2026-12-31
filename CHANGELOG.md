@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [2.0.1] - 2026-12-31
+
+- `package.json` declares its keywords: `aurelia`, `aurelia2`, `captcha`, `proof-of-work`, `form`, `blackcube`.
+- `@blackcube/lockbot` is required in `^1.0`.
+
 ## [2.0.0] - 2026-12-22
 
 - The major version follows the Blackcube 2.0.0 packages. The API does not change.

@@ -1,6 +1,6 @@
 {
     "name": "@blackcube/aurelia-lockbot",
-    "version": "2.0.0",
+    "version": "2.0.1",
     "description": "Blackcube Lockbot for Aurelia 2: the lockbot-security attribute that protects a form with a proof of work challenge solved by @blackcube/lockbot; the routes it calls come from blackcube/lockbot (Yii3) or @blackcube/nestjs-lockbot",
     "author": "Philippe Gaultier <philippe@blackcube.io>",
     "license": "BSD-3-Clause",
@@ -28,7 +28,7 @@
         "CHANGELOG.md"
     ],
     "dependencies": {
-        "@blackcube/lockbot": "^1.0.0"
+        "@blackcube/lockbot": "^1.0"
     },
     "devDependencies": {
         "@aurelia/vite-plugin": "^2.0.0-rc.2",
@@ -47,5 +47,13 @@
         "prebuild": "npm run clean",
         "build:watch": "vite build --watch",
         "prepublishOnly": "npm run build"
-    }
+    },
+    "keywords": [
+        "aurelia",
+        "aurelia2",
+        "captcha",
+        "proof-of-work",
+        "form",
+        "blackcube"
+    ]
 }
