@@ -46,6 +46,7 @@ au.enhance({ host: document.body, component: {} });
 | [`@blackcube/lockbot`](https://www.npmjs.com/package/@blackcube/lockbot) ([GitHub](https://github.com/blackcubeio/nodejs-lockbot)) | the browser side without framework: the service this attribute uses |
 | [`blackcube/lockbot`](https://packagist.org/packages/blackcube/lockbot) ([GitHub](https://github.com/blackcubeio/lockbot)) | the handlers to add to a Yii3 application |
 | [`@blackcube/nestjs-lockbot`](https://www.npmjs.com/package/@blackcube/nestjs-lockbot) ([GitHub](https://github.com/blackcubeio/nestjs-lockbot)) | the module to add to a NestJS application |
+| [`blackcube-lockbot`](https://crates.io/crates/blackcube-lockbot) ([GitHub](https://github.com/blackcubeio/rust-lockbot)) | the same captcha for a Rust application, without a web framework |
 
 ## License
 
